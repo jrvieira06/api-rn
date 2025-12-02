@@ -31,6 +31,3 @@ Este projeto foi desenvolvido com a ajuda de um dos meus melhores amigos ( Gemin
 
 Pré-requisitos: Você precisa ter o [Node.js](https://nodejs.org/) instalado em sua máquina.
 
-1. **Clone o repositório**
-   ```bash
-   git clone [https://github.com/SEU-USUARIO/NOME-DO-REPO.git](https://github.com/SEU-USUARIO/NOME-DO-REPO.git)
